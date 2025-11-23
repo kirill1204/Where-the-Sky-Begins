@@ -1,0 +1,429 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body {
+    background: #fbfbfb;
+}
+
+.header::before {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: black;
+}
+
+.header::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: black;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__nav-list {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+}
+
+.header__nav-link {
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 20px;
+    color: #242424;
+
+}
+
+.header__nav-link.one:hover::after {
+    content: '';
+    display: block;
+    width: 55px;
+    height: 3px;
+    background: black;
+}
+
+.header__nav-link.two:hover::after {
+    content: '';
+    display: block;
+    width: 76px;
+    height: 3px;
+    background: black;
+}
+
+.header__nav-link.three:hover::after {
+    content: '';
+    display: block;
+    width: 87px;
+    height: 3px;
+    background: black;
+}
+
+.intro {
+    background: url(../images/intro.jpg) no-repeat bottom /cover;
+    height: 666px;
+}
+
+.intro__title {
+    padding-top: 346px;
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 80px;
+    color: #242424;
+    display: flex;
+    justify-content: center;
+}
+
+.intro__link {
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+    border: 2px solid #242424;
+    max-width: 263px;
+    width: 100%;
+    height: 60px;
+    display: inline-block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto 0;
+}
+
+.about {
+    margin-bottom: 80px;
+}
+
+.about__box {
+    display: flex;
+    gap: 20px;
+}
+
+.about__right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about__title {
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 40px;
+    color: #242424;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.about__title::after {
+    content: '';
+    display: block;
+    width: 87px;
+    height: 3px;
+    background: black;
+}
+
+.about__text {
+    margin-top: 20px;
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 20px;
+    color: #242424;
+}
+
+.catalog {
+    padding-bottom: 140px;
+
+}
+
+
+
+.catalog__box {
+    display: flex;
+    gap: 20px;
+}
+
+.catalog__left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.catalog__title {
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 40px;
+    color: #242424;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.catalog__title::after {
+    content: '';
+    display: block;
+    width: 87px;
+    height: 3px;
+    background: black;
+}
+
+.catalog__text {
+
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 20px;
+    color: #242424;
+}
+
+.catalog__link {
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+    display: inline-block;
+    border: 2px solid #242424;
+    width: 263px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer {
+    padding-bottom: 40px;
+}
+
+.footer::before {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: black;
+    margin-bottom: 40px;
+}
+
+.footer__item-title {
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 90%;
+    color: #242424;
+}
+
+.footer__item-text {
+    margin-top: 20px;
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 16px;
+    color: #242424;
+    max-width: 268px;
+    width: 100%;
+}
+
+.footer__item-link {
+    font-family: 'Share';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 90%;
+    color: #242424;
+    margin-top: 20px;
+}
+
+.footer__box {
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer__item-logo {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+
+}
+
+@media (max-width:1000px) {
+    .about__img {
+        height: 270px;
+
+    }
+
+    .catalog__img {
+        height: 320px;
+    }
+
+    .about__text,
+    .catalog__text {
+        font-size: 18px;
+    }
+
+    .about__title,
+    .catalog__title {
+        font-size: 36px;
+    }
+
+    .catalog__link {
+        height: 50px;
+        width: 220px;
+    }
+}
+
+@media (max-width:900px) {
+    .intro__title {
+        font-size: 70px;
+    }
+
+    .about__img {
+        height: 245px;
+    }
+
+    .catalog__img {
+        height: 290px;
+    }
+}
+
+@media (max-width:800px) {
+    .about__text {
+        width: 451px;
+    }
+
+    .about__box {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .catalog__box {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .catalog__text {
+        width: 421px;
+    }
+
+    .footer__item-text {
+        font-size: 14px;
+        width: 200px;
+    }
+
+    .footer__item-link {
+        font-size: 14px;
+    }
+
+    .intro__title {
+        font-size: 60px;
+    }
+
+    .header__nav-list {
+        gap: 80px;
+    }
+}
+
+@media (max-width:600px) {
+    .intro {
+        height: 550px;
+    }
+
+    .intro__title {
+        font-size: 50px;
+    }
+
+    .intro__box {
+        align-items: center;
+    }
+
+    .header__nav-list {
+        gap: 45px;
+    }
+
+    .footer__item-text {
+        width: 150px;
+        font-size: 12px;
+    }
+
+    .footer__item-link {
+        font-size: 13px;
+    }
+
+    .footer__box {
+        justify-content: space-between;
+    }
+}
+
+@media (max-width:400px) {
+    .footer__box {
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
+    }
+
+    .footer__item-text {
+        width: 200px;
+        font-size: 14px;
+    }
+
+    .footer__item-link {
+        font-size: 14px;
+    }
+
+    .header__nav-list {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .intro__title {
+        padding-top: 220px;
+        font-size: 34px;
+    }
+
+    .intro__link {
+        height: 40px;
+        width: 200px;
+    }
+
+    .about__text,
+    .catalog__text {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .about__title,
+    .catalog__title {
+        font-size: 32px;
+    }
+
+    .about__img,
+    .catalog__img {
+        width: 100%;
+    }
+
+}
+
+@media (max-width:320px) {
+    .catalog__img {
+        height: 250px;
+    }
+    .about__img {
+        height: 230px;
+    }
+}
