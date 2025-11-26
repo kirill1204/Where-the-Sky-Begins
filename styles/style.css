@@ -8,6 +8,10 @@ a {
     text-decoration: none;
 }
 
+ul {
+    list-style: none;
+}
+
 .container {
     max-width: 1140px;
     width: 100%;
@@ -248,6 +252,17 @@ body {
     line-height: 90%;
     color: #242424;
     margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer__item-link::before {
+    content: '';
+    display: block;
+    width: 4px;
+    height: 4px;
+    background: black;
 }
 
 .footer__box {
@@ -392,8 +407,9 @@ body {
     }
 
     .intro__title {
-        padding-top: 220px;
+        padding-top: 180px;
         font-size: 34px;
+        text-align: center;
     }
 
     .intro__link {
@@ -423,6 +439,7 @@ body {
     .catalog__img {
         height: 250px;
     }
+
     .about__img {
         height: 230px;
     }
